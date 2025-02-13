@@ -1,8 +1,10 @@
-**Timeliness of Replies** - 
+**Backup Communication** - Zoom for meetings, gmail for communication.
 
-**When to use @everyone** - 
+**Timeliness of Replies** - Within 24 hrs, if they respond later, there should be a decent enough reason. Family issues, sick, e.t.c. Try to respond when you can.
 
-**Who should reply** - 
+**When to use @everyone** - For emergencies, such as the main repository being deleted or have been involved in an accident. Additionally, if you will be unable to attend the meeting. If it is of lesser importance, you may use "@silent @everyone". This will @everyone, but it won't give the notification. 
+
+**Who should reply to question's** - Anyone, provided they are trying to help solve the question.
 
 **Meeting Time Slots** - Tu/Thu 6-7:15
 
