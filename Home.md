@@ -1,7 +1,7 @@
 Welcome to the Cos420Ceagulls wiki!
 
 Meeting Times:
-Thursday Nights at 6pm on Discord or Zoom
+Tuesday/Thursday Nights at 6pm on Discord or Zoom
 
 Other available times:
-Tuesday Nights at 6pm on Discord or Zoom
+Before class Tuesday (From 2:30 on wards).
