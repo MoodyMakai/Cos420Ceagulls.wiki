@@ -6,6 +6,6 @@
 
 **Who should reply to question's** - Anyone, provided they are trying to help solve the question.
 
-**Meeting Time Slots** - Tu/Thu 6:00PM-7:15PM
+**Meeting Time Slots** - Tu/Thu 6:00PM - 7:15PM
 
-**Extra Time Slots** - (Tentative, check with Makai) Tues 3:00PM - 3:30PM
+**Extra Time Slots** - (Tentative) Tues 3:00PM - 3:30PM or Tues 2:30PM - 3:00PM. Other times to be arranged on a as needed basis.
