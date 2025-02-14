@@ -8,4 +8,4 @@
 
 **Meeting Time Slots** - Tu/Thu 6:00PM - 7:15PM
 
-**Extra Time Slots** - (Tentative) Tues 3:00PM - 3:30PM or Tues 2:30PM - 3:00PM. Other times to be arranged on a as needed basis.
+**Extra Time Slots** - (Tentative) Tues/Thurs 3:00PM - 3:30PM or Tues/Thurs 2:30PM - 3:00PM. Other times to be arranged on a as needed basis.
